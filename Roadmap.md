@@ -7,7 +7,7 @@
 2. instruct it to begin an operation on next turn (e.g. set to intercept enemy ships, or colonise)
 
 ### Select a planet
-1. instruct it to build a structure
+1. instruct it to build a structure (currentTurn + HoweverManyTurnsItTakes)
 2. instruct it to build a new ship (if applicable)
 3. change power 
 4. instruct it to sell structure
