@@ -20,5 +20,5 @@
 ## Turn Manager
 
 1. Units are moved around the map first
-2. If units of different sides within the same sector, then signal an attack
+2. If units of different sides within the same sector, then signal a confrontation
 3. Build queue of each planet advances by 1
