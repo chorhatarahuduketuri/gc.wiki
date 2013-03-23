@@ -2,15 +2,15 @@
 
 ## User interaction
 
-* Select a unit
+### Select a unit
 1. move it to a destination sector within range.
 2. instruct it to begin an operation on next turn (e.g. set to intercept enemy ships, or colonise)
 
-* Select a planet
+### Select a planet
 1. instruct it to build a structure
 2. instruct it to build a new ship (if applicable)
-2. change power 
-3. instruct it to sell structure
+3. change power 
+4. instruct it to sell structure
 
 ## AI interaction
 
