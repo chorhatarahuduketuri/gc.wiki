@@ -17,7 +17,7 @@
 1. AI decides where to move units
 2. AI decides what structures to build / sell 
 
-## Turn Manager
+## Turn Manager (decides whether there are any conflicts)
 
 1. Units are moved around the map first
 2. If units of different sides within the same sector, then signal a confrontation
