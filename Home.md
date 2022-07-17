@@ -12,7 +12,7 @@ Here is a quick breakdown of the design
   * contains a turn processor
     * The TurnProcessor class is called whenever the user presses the End turn button. 
     * `computeAiTurns()` lets the AI create a list of outstanding orders  
-    * `processTurn()` looks at a list of outstanding orders that both players have made in the turn. 
+    * `endTurn()` looks at a list of outstanding orders that both players have made in the turn. 
     * For each order, the TurnProcessor looks at the changes made. 
       * updateBuildQueues: It advances the build queue, where a user requests for ships to be built. If a new ship has been finished, the turn processor makes its appear in the sector it was built in. 
       * processPendingMoves: If a ship is to be moved, the TurnProcessor will remove the ship from           
