@@ -4,7 +4,7 @@ Here is a quick breakdown of the design
 
 * The app starts in view/Start.java at 
   * the entry point is onCreate() and it sets up the global variables, various button bindings, including the the view of the galaxy    
-     called GalaxyView
+    called GalaxyView
     * GalaxyView contains:
       * a 2D array of Sector objects, representing the galaxy. A Sector can optionally have a System (e.g. a planet) and can have 0 or more ships.
       * code to draw a grid on the screen showing a subset of the galaxy, which you can pan around using your finger
