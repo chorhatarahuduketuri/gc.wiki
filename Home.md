@@ -1,6 +1,6 @@
 # Welcome to the gc wiki!
 
-A quick breakdown of the design of the design 
+Here is a quick breakdown of the design 
 
 * The app starts in view/Start.java at the entry point onCreate():
   * sets up the global variables, various button bindings, including the the view of the galaxy called GalaxyView
