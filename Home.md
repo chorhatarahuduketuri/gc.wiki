@@ -15,6 +15,8 @@ Here is a quick breakdown of the design
     * For each order, the TurnProcessor looks at the changes made. If a ship is to be moved, the TurnProcessor will remove the ship from           
       its current Sector and move it to its destination Sector. If there are ships from different players in the same sector at the same 
       time, then a battle event is raised. The battle event is returned to the Start class so that it can produce a popup 
+    * It also advances the build queue, where a user requests for ships to be built. If a new ship has been finished, the turn processor     
+      makes its appear in the sector it was built in.   
 
 
 Javadoc documentation here: https://chorhatarahuduketuri.github.io/gc/docs/index.html
